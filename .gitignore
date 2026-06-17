@@ -1,0 +1,21 @@
+# Virtual environments
+venv/
+.venv/
+env/
+venv_absa/
+
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Installer files
+python-3.11.9-amd64.exe
+
+# OS generated files
+.DS_Store
+Thumbs.db
